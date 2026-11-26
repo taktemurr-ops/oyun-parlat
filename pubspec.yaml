@@ -1,0 +1,24 @@
+name: oyun_parlat
+description: "Parlat! – Boşta ve Simülasyon merkez uygulamasının oyunu."
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  studio_core:
+    git:
+      url: https://github.com/taktemurr-ops/studio-core
+      ref: 8cb935c63a86ca3e5fb38758edd5bb8ec44dccdd
+  simulasyon_motoru:
+    git:
+      url: https://github.com/taktemurr-ops/simulasyon-motoru
+      ref: 8deb9855d8373041ed9cfafadfa099136656dd8f
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
